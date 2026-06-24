@@ -1,12 +1,12 @@
 # Energy Consumption Forecasting System
 
-## Infosys Springboard AI Internship Final Project
 
-This project is the culmination of my AI internship with Infosys Springboard. It demonstrates the application of various machine learning techniques to forecast energy consumption, showcasing the skills and knowledge gained during the internship.
+
+
 
 ### Project Context
 
-As part of the Infosys Springboard AI internship, this final project aims to solve a real-world problem using artificial intelligence and machine learning. The Energy Consumption Forecasting System applies advanced data analysis and predictive modeling techniques to the critical area of energy management, aligning with the internship's focus on practical AI applications.
+This project aims to solve a real-world problem using artificial intelligence and machine learning. The Energy Consumption Forecasting System applies advanced data analysis and predictive modeling techniques to the critical area of energy management.
 
 ### Skills Demonstrated
 
